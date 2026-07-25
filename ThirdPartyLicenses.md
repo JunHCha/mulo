@@ -1,5 +1,8 @@
 # Third-Party Licenses
 
+Mulo 자체는 [MIT](LICENSE)로 배포됩니다. 아래는 Mulo에 포함된 제3자 코드의
+라이선스이며, 재배포 시 이 고지를 유지해야 합니다.
+
 ## AudioCap
 
 `Sources/MuloCore/CoreAudioSupport.swift` 및 `Sources/MuloCore/ProcessTapRouter.swift`의
