@@ -1,0 +1,47 @@
+{
+  "last_synced_commit": null,
+  "synced_at": "2026-07-23T00:00:00Z",
+  "note": "초기 생성 시점이라 기준 커밋이 없다. 첫 /domain-docs sync 실행 시 당시 HEAD로 채워진다.",
+  "documents": {
+    "architecture.md": {
+      "description": "디렉토리 구조, 오디오 신호 경로, 제어 흐름, 스레드 모델, 자원 해제 순서",
+      "last_updated": "2026-07-23"
+    },
+    "source-index.md": {
+      "description": "파일별 핵심 심볼과 역할 인덱스",
+      "last_updated": "2026-07-23"
+    },
+    "coding-style.md": {
+      "description": "기술 스택, 실시간 오디오 규칙, 오류 처리, 라이선스 경계",
+      "last_updated": "2026-07-23"
+    },
+    "features.md": {
+      "description": "기능 목록, 상태 표시, 의도적 제외 범위, 알려진 제한",
+      "last_updated": "2026-07-23"
+    },
+    "build-test.md": {
+      "description": "빌드/테스트 명령, 앱 번들이 필요한 이유, 수동 검증 절차",
+      "last_updated": "2026-07-23"
+    }
+  },
+  "decisions": {
+    "count": 2,
+    "last_id": 2,
+    "index": [
+      {
+        "id": 1,
+        "file": "001-core-audio-process-tap.md",
+        "title": "Core Audio Process Tap으로 앱별 오디오 캡처",
+        "status": "Accepted",
+        "date": "2026-07-23"
+      },
+      {
+        "id": 2,
+        "file": "002-gpl-reference-boundary.md",
+        "title": "GPL 참고 프로젝트와의 코드 경계",
+        "status": "Accepted",
+        "date": "2026-07-23"
+      }
+    ]
+  }
+}

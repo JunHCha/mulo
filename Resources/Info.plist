@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>Mulo</string>
+	<key>CFBundleDisplayName</key>
+	<string>Mulo</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.junhyeong.mulo</string>
+	<key>CFBundleExecutable</key>
+	<string>Mulo</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Safari/Chrome의 재생 사운드를 선택한 오디오 인터페이스 채널로 라우팅하기 위해 시스템 오디오 캡처 권한이 필요합니다.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026. Process tap routing adapted from AudioCap (BSD-2).</string>
+</dict>
+</plist>
